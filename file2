@@ -1,0 +1,22 @@
+import java.util.Scanner;
+
+public class Latihan2 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        int[] angka = new int[5];
+
+        for (int i = 0; i < angka.length; i++) {
+            System.out.print("Masukkan bilangan ke-" + (i + 1) + ": ");
+            angka[i] = input.nextInt();
+        }
+
+        System.out.println("\nBilangan genap:");
+
+        for (int i = 0; i < angka.length; i++) {
+            if (angka[i] % 2 == 0) {
+                System.out.println("Indeks " + i + " = " + angka[i]);
+            }
+        }
+    }
+}
